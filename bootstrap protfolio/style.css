@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+:root {
+    --primary-color: rgb(72, 72, 255);
+    --secondary-color: rgb(255, 20, 243);
+    --gradient: linear-gradient(135deg, var(--primary-color),
+            var(--secondary-color));
+    --shadow: 0 10 30 rgb(0, 0, 0, 0.1);
+    --transition: all 0.4s ease;
+    --transform: translate(-5px);
+    --text-white: white;
+    --text-black: black;
+    --reverse-gradient: linear-gradient(135deg,
+            var(--secondary-color),
+            var(--primary-color));
+
+}
+
+body {
+    font-family: "poppins", sans-serif;
+    scroll-behavior: smooth;
+    transition: var(--transition);
+    overflow-x: hidden;
+
+}
+html {
+  scroll-padding-top: 100px;
+}
+
+
+.navbar {
+    transition: var(--transition);
+    background: aliceblue;
+    padding: 13px 0px;
+}
+
+
+
+
+.nav-link {
+    position: relative;
+    font-weight: 500;
+    margin: 0px 16px;
+
+}
+
+.nav-link:hover {
+    color: var(--primary-color);
+    transform: var(--transform);
+    border-radius: 30px;
+    background: white;
+    box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+}
+
+#hero {
+    background: var(--gradient);
+    position: relative;
+    overflow: hidden;
+    padding: 180px 0 300px;
+    color: var(--text-white);
+}
+
+.profile {
+    height: 430px;
+    max-width: 450px;
+    width: 180%;
+
+}
+
+.hero-content {
+    position: relative;
+}
+
+#hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 23px;
+}
+
+#hero h3 {
+    font-size: 1.5rem;
+    margin-bottom: 23px;
+}
+
+.btn-primary {
+
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: none;
+    color: black;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.btn-primary:hover {
+    background: var(--reverse-gradient);
+
+}
+
+.hero-wave {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    height: 200px;
+    width: 100%;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 400;
+}
+
+.h-line {
+    background: var(--gradient);
+    height: 10px;
+    width: 5rem;
+    border: none;
+    margin-bottom: 50px;
+    border-radius: 30px;
+}
+
+.sdsd {
+
+    font-weight: 600;
+}
+
+.dsds {
+
+    height: 00px;
+    border-radius: 30px;
+    border: none;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.dsds img {
+    width: 100%;
+    height: 300px;
+    border-radius: 30px;
+
+}
+
+.dsds:hover {
+    transform: scale(1.1);
+    transition: all 0.5s;
+}
+
+
+.box-ad{
+   box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+
+#contact{
+    position: relative;
+    overflow: hidden;
+   background: var(--gradient);
+   color: white;
+  
+}
+.contact-wave{
+   position: absolute;
+  top: 0;
+  right: 0;
+  height:100px;
+  width: 100%;
+}
+.fdfda{
+    margin-top: 100px;
+}
+.social-link a{
+    font-size: 30px;
+    color: white;
+   margin-left: 10px;
+}
+.social-link a:hover{
+    box-shadow: 10px 5px 5px rgb(255, 248, 248);
+    transition: all 0.5s;
+    border-radius: 10px;
+}
+
+
+
+:root[data-bs-theme="dark"] #hero {
+  background: var(--dm-gradient-hero);
+  color: var(--dm-text);
+}
+:root[data-bs-theme="dark"] #hero h1,
+:root[data-bs-theme="dark"] #hero h3,
+:root[data-bs-theme="dark"] #hero p {
+  color: var(--dm-text);
+}
+
+:root[data-bs-theme="dark"] #Contact {
+  background: var(--dm-gradient-hero);
+  color: var(--dm-text);
+}
+:root[data-bs-theme="dark"] #Contact h1,
+:root[data-bs-theme="dark"] #Contact h3,
+:root[data-bs-theme="dark"] #Contact p {
+  color: var(--dm-text);
+}

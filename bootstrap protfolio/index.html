@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+      <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+     <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+        <div class="container">
+            <a class="navbar-brand fs-2 text-danger " href="#">Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#About">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Service">Service</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Testimonials">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <button id="darkModeToggle" class="btn btn-outline-dark ms-3">
+    🌙 Dark Mode
+</button>
+
+
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero">
+        <div class="container">
+            <div class="row aling-items-center ">
+                <div class="col-lg-7 text-center text-lg-start hero-content fade-in" data-aos="fade-right">
+                    <h1>Hello, I'm Amit</h1>
+                    <h3> Software Engineer & Fullstack Developer</h3>
+                    <p>full-stack digital experiences from pixel-perfect front-ends to robust, scalable back-ends. <br>
+                        I bring ideas to life using the latest technologies across the entire development stack</p>
+
+                    <a href="" class="btn btn-primary text-center">View my works</a>
+                </div>
+                <div class="col-lg-5 text-center"  data-aos="flip-up">
+                    <img src="img/IMG_4616.jpg" class="img-fluid  profile rounded-circle " alt="">
+                </div>
+            </div>
+        </div>
+        <svg class="hero-wave" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" viewBox="0 0 1440 320">
+            <path fill="#ffffff" fill-opacity="1"
+                d="M0,128L30,149.3C60,171,120,213,180,192C240,171,300,85,360,74.7C420,64,480,128,540,154.7C600,181,660,171,720,144C780,117,840,75,900,80C960,85,1020,139,1080,176C1140,213,1200,235,1260,208C1320,181,1380,107,1410,69.3L1440,32L1440,320L1410,320C1380,320,1320,320,1260,320C1200,320,1140,320,1080,320C1020,320,960,320,900,320C840,320,780,320,720,320C660,320,600,320,540,320C480,320,420,320,360,320C300,320,240,320,180,320C120,320,60,320,30,320L0,320Z">
+            </path>
+        </svg>
+    </section>
+
+
+    <section id="About" class="title">
+
+        <h1 class="text-center" data-aos="zoom-out-up" >About</h1>
+        <hr class="mx-auto h-line">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7" data-aos="fade-right"  >
+                    <img src="img/ai-generated-8684869_1280.jpg" style="width: 600px; height: 600px;"
+                        class="img-fluid mt-5 " alt="">
+                </div>
+                <div class="col-lg-5" data-aos="fade-left">
+                    <h3 class="text-center text-lg-start mt-5">My journey</h3>
+                    <p class="fs-6 sdsd mt-4">My journey in web development began with a strong curiosity about how
+                        websites are built. I started with the basics of HTML and CSS, and gradually I was able to
+                        design simple static pages. As I improved, I discovered the power of JavaScript, which brought
+                        interactivity and life to my projects. Styling became more exciting when I explored Bootstrap
+                        and Tailwind CSS, which helped me design beautiful layouts quickly.</p>
+                    <p class="fs-6 sdsd mt-4"> With growing confidence, I stepped into the world of frontend frameworks
+                        like React. This experience allowed me to create dynamic and fast applications. Soon after, I
+                        decided to move towards the backend, where I learned Node.js and Express.js. I practiced
+                        building APIs and worked with databases like MongoDB and MySQL to make my projects more powerful
+                        and complete. Along the way, I understood the importance of clean code, debugging, and following
+                        best practices.</p>
+                    <p class="fs-6 sdsd mt-4 "> To manage my projects better, I also explored Git and GitHub for version
+                        control and collaboration. With each step, I transformed from a beginner into a confident
+                        developer. Today, I am proud to call myself a Full Stack Developer in progress. My goal is to
+                        continue learning, building, and contributing to impactful web solutions that can make a real
+                        difference.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="Service">
+
+        <h1 class="text-center mt-5" data-aos="zoom-out-up">Service</h1>
+        <hr class="mx-auto h-line">
+        <div class="container">
+            <div class="row aling-items-center" data-aos="zoom-in-up">
+                <div class="col-lg-4 mb-5">
+                    <div class="card h-100 mb-5 text-center dsds">
+                        <img src="img/artificial-intelligence-5760555_1280.webp" class="card-img-top img-fluid"
+                            alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Frontend Development</h5>
+                            <p class="card-text">Crafting visually engaging and responsive web interfaces using modern
+                                frameworks like React, Vue, and Angular.</p>
+                            <a href="#" class="btn btn-primary fs-6 mt-3">Contact for Frontend Project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-5">
+                    <div class="card h-100 mb-5 text-center dsds">
+                        <img src="img/ai-generated-9241538_1280.jpg" class="card-img-top img-fluid" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Backend Development</h5>
+                            <p class="card-text">Building robust, secure, and scalable server-side applications and
+                                REST/GraphQL APIs with Node.js, Express, or Django.</p>
+                            <a href="#" class="btn btn-primary fs-6 mt-3">Contact for Backend Project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-5">
+                    <div class="card h-100 mb-5 text-center dsds">
+                        <img src="img/developer-3461405_1280.webp" class="card-img-top img-fluid" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Full Stack Solutions</h5>
+                            <p class="card-text">End-to-end development solutions combining frontend and backend
+                                technologies for dynamic, real-world web applications.</p>
+                            <a href="#" class="btn btn-primary fs-6 mt-3">Contact for Fullstack Projects</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row aling-items-center">
+                    <div class="col-lg-4 mb-5">
+                        <div class="card h-100 mb-5 text-center dsds">
+                            <img src="img/programming-9199585_960_720.png" class="card-img-top img-fluid" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">DevOps & Deployment</h5>
+                                <p class="card-text">Automating deployments with Docker, GitHub Actions, and deploying
+                                    on AWS, Vercel, or DigitalOcean for scalable infrastructure.</p>
+                                <a href="#" class="btn btn-primary fs-6 mt-3">Contact For DevOps Projects</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-5">
+                        <div class="card h-100 mb-5 text-center dsds">
+                            <img src="img/computer-4795762_640.jpg" class="card-img-top img-fluid" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">E-commerce Development</h5>
+                                <p class="card-text">Creating modern, feature-rich online stores with payment gateway
+                                    integrations like Stripe, Razorpay, and PayPal.</p>
+                                <a href="#" class="btn btn-primary fs-6 mt-3">Contact for E-commerce Solutions</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-5">
+                        <div class="card h-100 mb-5 text-center dsds">
+                            <img src="img/mobile-phone-1087845_1280.webp" class="card-img-top img-fluid" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Mobile App Development</h5>
+                                <p class="card-text">Developing mobile apps for Android and iOS using cross-platform
+                                    frameworks like React Native or Flutter.</p>
+                                <a href="#" class="btn btn-primary fs-6 mt-3">Contact for Mobile Apps Projects</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="skills">
+        <h1 class="text-center mt-5" data-aos="zoom-out-up">skills</h1>
+        <hr class="mx-auto h-line">
+
+        <div class="container">
+            <div class="row" data-aos="fade-down-right">
+                <div class="col-lg-4 mb-5">
+                    <h5 class="text-center mb3">Frontend Development</h5>
+                    <div class="list-group">
+
+                        <button type="button" class="list-group-item list-group-item-action bg-dark text-white ">HTML5,
+                            CSS3, JavaScript</button>
+                        <button type="button" class="list-group-item list-group-item-action">React.js, Next.js</button>
+                        <button type="button" class="list-group-item list-group-item-action">Bootstrap, Tailwind
+                            CSS</button>
+                        <button type="button" class="list-group-item list-group-item-action">Responsive & UI/UX
+                            Design</button>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-center mb3">Backend Development</h5>
+                    <div class="list-group">
+
+                        <button type="button" class="list-group-item list-group-item-action bg-dark text-white">Node.js,
+                            Express.js</button>
+                        <button type="button" class="list-group-item list-group-item-action">MongoDB, Mongoose</button>
+                        <button type="button" class="list-group-item list-group-item-action">MySQL, PostgreSQL</button>
+                        <button type="button" class="list-group-item list-group-item-action">API Development
+                            (REST/GraphQL)</button>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-center mb3">Full Stack Development</h5>
+                    <div class="list-group">
+
+                        <button type="button" class="list-group-item list-group-item-action bg-dark text-white">MERN
+                            Stack</button>
+                        <button type="button" class="list-group-item list-group-item-action">Authentication &
+                            Authorization</button>
+                        <button type="button" class="list-group-item list-group-item-action">State Management
+                            (Redux/Zustand)</button>
+                        <button type="button" class="list-group-item list-group-item-action">MVC Architecture</button>
+                    </div>
+                </div>
+            </div>
+            <div class="row" data-aos="fade-down-left">
+                <div class="col-lg-4">
+                    <h5 class="text-center mb3">DevOps & Deployment</h5>
+                    <div class="list-group">
+
+                        <button type="button" class="list-group-item list-group-item-action bg-dark text-white">Docker,
+                            GitHub Actions</button>
+                        <button type="button" class="list-group-item list-group-item-action">CI/CD Pipelines</button>
+                        <button type="button" class="list-group-item list-group-item-action">AWS, Vercel, Netlify,
+                            Heroku</button>
+                        <button type="button" class="list-group-item list-group-item-action">Version Control (Git &
+                            GitHub)</button>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-center mb3">Mobile App Development</h5>
+                    <div class="list-group">
+
+                        <button type="button" class="list-group-item list-group-item-action bg-dark text-white">React
+                            Native</button>
+                        <button type="button" class="list-group-item list-group-item-action">Flutter (Beginner)</button>
+                        <button type="button" class="list-group-item list-group-item-action">Cross-Platform
+                            Development</button>
+                        <button type="button" class="list-group-item list-group-item-action">UI Components &
+                            Navigation</button>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-center mb3">Tools & Soft Skillst</h5>
+                    <div class="list-group">
+
+                        <button type="button" class="list-group-item list-group-item-action bg-dark text-white">VS Code,
+                            Postman, Figma</button>
+                        <button type="button" class="list-group-item list-group-item-action">Agile & Scrum</button>
+                        <button type="button" class="list-group-item list-group-item-action">Problem Solving &
+                            Debugging</button>
+                        <button type="button" class="list-group-item list-group-item-action">Team Collaboration &
+                            Communication</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="Portfolio">
+        <h1 class="text-center mt-5" data-aos="zoom-out-up">Portfolio</h1>
+        <hr class="mx-auto h-line">
+
+        <div class="container  ">
+            <div class="row">
+
+
+
+                <div class="col-lg-4 box-ad" data-aos="zoom-out-right">
+                    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active" data-bs-interval="2000">
+                                <img src="img/{5EB333D4-0F40-4C03-9EC0-8A644C72B9FB}.png" class="img-fluid" alt="...">
+                                <div class="card h-100 text-center ">
+                                    <div class="card-body">
+                                        <h5 class="card-title">social media</h5>
+
+                                        <p class="card-text">Music Dashboard UI – A modern, stylish design with sidebar
+                                            navigation, artist cards & interactive layout. 🚀 #UIDesign #WebDevelopment
+                                            #RedAndWhite</p>
+                                        <a href="https://social-media-awgx.vercel.app/" class="card-link"
+                                            target="_blank">View post</a>
+
+                                    </div>
+                                </div>
+
+
+                            </div>
+                            <div class="carousel-item">
+                                <img src="img/{90D37AAF-69A6-44FA-A300-FC3CFA779720}.png" class="img-fluid" alt="...">
+                                <div class="card h-100 text-center">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Burger King</h5>
+
+                                        <p class="card-text">Designed a Burger King-inspired website – with offers,
+                                            value meals & a mouthwatering menu section. #CodingJourney #WebDesign”</p>
+                                        <a href="https://burger-kin22-aq8m.vercel.app/" class="card-link"
+                                            target="_blankz">View post</a>
+
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="carousel-item">
+                                <img src="img/{2C8427D4-52CE-4081-802B-4C57B63F915E}.png" class="img-fluid" alt="...">
+
+                                <div class="card h-100 text-center">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Food wagen</h5>
+
+                                        <p class="card-text">Foodwagen is a fast, simple, and convenient food delivery
+                                            and pickup platform that helps users discover and order delicious meals from
+                                            nearby restaurants with just a few clicks.</p>
+                                        <a href="https://cssprojectfood.vercel.app/" class="card-link"
+                                            target="_blank">Card link</a>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-lg-4 box-ad" data-aos="zoom-in-down">
+
+                    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active" data-bs-interval="2000">
+                                <img src="img/{90D37AAF-69A6-44FA-A300-FC3CFA779720}.png" class="img-fluid" alt="...">
+                                <div class="card h-100 text-center">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Burger King</h5>
+
+                                        <p class="card-text">Designed a Burger King-inspired website – with offers,
+                                            value meals & a mouthwatering menu section. #CodingJourney #WebDesign”</p>
+                                        <a href="https://burger-kin22-aq8m.vercel.app/" class="card-link"
+                                            target="_blankz">View post</a>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="img/{2C8427D4-52CE-4081-802B-4C57B63F915E}.png" class="img-fluid" alt="...">
+
+                                <div class="card h-100 text-center">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Food wagen</h5>
+
+                                        <p class="card-text">Foodwagen is a fast, simple, and convenient food delivery
+                                            and pickup platform that helps users discover and order delicious meals from
+                                            nearby restaurants with just a few clicks.</p>
+                                        <a href="https://cssprojectfood.vercel.app/" class="card-link"
+                                            target="_blank">Card link</a>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="img/{5EB333D4-0F40-4C03-9EC0-8A644C72B9FB}.png" class="img-fluid" alt="...">
+                                <div class="card h-100 text-center ">
+                                    <div class="card-body">
+                                        <h5 class="card-title">social media</h5>
+
+                                        <p class="card-text">Music Dashboard UI – A modern, stylish design with sidebar
+                                            navigation, artist cards & interactive layout. 🚀 #UIDesign #WebDevelopment
+                                            #RedAndWhite</p>
+                                        <a href="https://social-media-awgx.vercel.app/" class="card-link"
+                                            target="_blank">View post</a>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="img/{2C8427D4-52CE-4081-802B-4C57B63F915E}.png" class="img-fluid" alt="...">
+
+                                <div class="card h-100 text-center">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Food wagen</h5>
+
+                                        <p class="card-text">Foodwagen is a fast, simple, and convenient food delivery
+                                            and pickup platform that helps users discover and order delicious meals from
+                                            nearby restaurants with just a few clicks.</p>
+                                        <a href="https://cssprojectfood.vercel.app/" class="card-link"
+                                            target="_blank">Card link</a>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 box-ad" data-aos="zoom-out-left">
+
+                    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+
+
+
+
+
+
+                            <div class="carousel-item active" data-bs-interval="2000">
+                                <img src="img/{2C8427D4-52CE-4081-802B-4C57B63F915E}.png" class="img-fluid" alt="...">
+
+                                <div class="card h-100 text-center">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Food wagen</h5>
+
+                                        <p class="card-text">Foodwagen is a fast, simple, and convenient food delivery
+                                            and pickup platform that helps users discover and order delicious meals from
+                                            nearby restaurants with just a few clicks.</p>
+                                        <a href="https://cssprojectfood.vercel.app/" class="card-link"
+                                            target="_blank">Card link</a>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="img/{5EB333D4-0F40-4C03-9EC0-8A644C72B9FB}.png" class="img-fluid" alt="...">
+                                <div class="card h-100 text-center ">
+                                    <div class="card-body">
+                                        <h5 class="card-title">social media</h5>
+
+                                        <p class="card-text">Music Dashboard UI – A modern, stylish design with sidebar
+                                            navigation, artist cards & interactive layout. 🚀 #UIDesign #WebDevelopment
+                                            #RedAndWhite</p>
+                                        <a href="https://social-media-awgx.vercel.app/" class="card-link"
+                                            target="_blank">View post</a>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item ">
+                                <img src="img/{90D37AAF-69A6-44FA-A300-FC3CFA779720}.png" class="img-fluid" alt="...">
+                                <div class="card h-100 text-center">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Burger King</h5>
+
+                                        <p class="card-text">Designed a Burger King-inspired website – with offers,
+                                            value meals & a mouthwatering menu section. #CodingJourney #WebDesign”</p>
+                                        <a href="https://burger-kin22-aq8m.vercel.app/" class="card-link"
+                                            target="_blankz">View post</a>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="Testimonials">
+        <h1 class="text-center mt-5" data-aos="zoom-out-up">Testimonials</h1>
+        <hr class="mx-auto h-line">
+        <div class="container">
+            <div class="row text-center justify-content-center" data-aos="flip-left">
+                <div class="col-lg-4 mb-5">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" class="rounded-circle" alt="">
+                    <h5 class="mt-3">Sarah Johnson</h5>
+                    <p class="fst-italic"> "Alice delivered our project with impressive quality and ahead
+                        of schedule. Her attention to detail and clear communication
+                        made the process seamless."</p>
+                </div>
+                <div class="col-lg-4 mb-5">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" class="rounded-circle" alt="">
+                    <h5 class="mt-3">Michael Lee</h5>
+                    <p class="fst-italic"> "Working with Alice was a fantastic experience. She understood
+                        our requirements perfectly and transformed them into a fast,
+                        modern web app."</p>
+
+                </div>
+                <div class="col-lg-4 mb-5">
+                    <img src="https://randomuser.me/api/portraits/women/65.jpg" class="rounded-circle" alt="">
+                    <h5 class="mt-3">Emily Davis</h5>
+                    <p class="fst-italic"> "I highly recommend Alice for any development work. She’s
+                        creative, quick to adapt, and always delivers top-notch
+                        results."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <svg xmlns="http://www.w3.org/2000/svg" class="contact-wave" preserveAspectRatio="none" viewBox="0 0 1440 320">
+            <path fill="#ffffffff" fill-opacity="1"
+                d="M0,192L26.7,176C53.3,160,107,128,160,117.3C213.3,107,267,117,320,138.7C373.3,160,427,192,480,181.3C533.3,171,587,117,640,122.7C693.3,128,747,192,800,229.3C853.3,267,907,277,960,250.7C1013.3,224,1067,160,1120,128C1173.3,96,1227,96,1280,128C1333.3,160,1387,224,1413,256L1440,288L1440,0L1413.3,0C1386.7,0,1333,0,1280,0C1226.7,0,1173,0,1120,0C1066.7,0,1013,0,960,0C906.7,0,853,0,800,0C746.7,0,693,0,640,0C586.7,0,533,0,480,0C426.7,0,373,0,320,0C266.7,0,213,0,160,0C106.7,0,53,0,27,0L0,0Z">
+            </path>
+        </svg>
+        <br>
+        <br>
+        <h1 class="text-center mt-5 fdfda" data-aos="zoom-out-up">contact</h1>
+        <hr class="mx-auto h-line">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6" data-aos="fade-down-right">
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Name</label>
+                            <input type="email" class="form-control" placeholder="Enter your Name" required
+                                aria-describedby="emailHelp">
+
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Email</label>
+                            <input type="email" required placeholder="Enter your email" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label>Message</label>
+                            <textarea class="form-control" required placeholder="Enter your message"
+                                rows="4"></textarea>
+                        </div>
+
+
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                    </form>
+                </div>
+                <div class="col-lg-6 mt-5" data-aos="fade-down-left">
+                    <h5>Address</h5>
+                    <p>123 Main Street, <br>
+                        Cityville, Country 12345</p>
+
+                    <h5>Phone</h5>
+                    <p><a href="tel:+123456789" class="text-decoration-none text-white">+1 (234) 567-890 </a></p>
+
+                    <h5>Email</h5>
+                    <p><a href="email:info@example.com" class="text-decoration-none text-white"></a>info@example.com</p>
+
+                    <h5>Follow Us</h5>
+                    <div class="social-link">
+                        <a href="https://www.linkedin.com/mynetwork/grow/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+
+                        <a href="https://github.com/rwbn9890/CAREER-X-AI" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+
+
+
+
+
+
+
+      <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({
+        duration:2000,
+        once:true,
+    } );
+  </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+<script>
+const toggleBtn = document.getElementById('darkModeToggle');
+const html = document.documentElement;
+const hero = document.getElementById('hero');
+const contact = document.getElementById('contact'); // <-- add this
+
+toggleBtn.addEventListener('click', () => {
+    if (html.getAttribute('data-bs-theme') === 'light') {
+        html.setAttribute('data-bs-theme', 'dark');
+        hero.style.background = 'var(--dark-gradient)';
+        contact.style.background = 'var(--dark-gradient)'; // <-- dark gradient
+        toggleBtn.textContent = '☀️ Light Mode';
+        toggleBtn.classList.replace('btn-outline-dark', 'btn-outline-light');
+    } else {
+        html.setAttribute('data-bs-theme', 'light');
+        hero.style.background = 'var(--gradient)';
+        contact.style.background = 'var(--gradient)'; // <-- light gradient
+        toggleBtn.textContent = '🌙 Dark Mode';
+        toggleBtn.classList.replace('btn-outline-light', 'btn-outline-dark');
+    }
+});
+
+</script>
+
+
+
+
+</body>
+
+</html>
